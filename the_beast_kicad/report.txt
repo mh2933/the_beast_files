@@ -1,0 +1,13 @@
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-F_Cu.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-In1_Cu.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-In2_Cu.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-B_Cu.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-F_Paste.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-B_Paste.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-F_Silkscreen.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-B_Silkscreen.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-F_Mask.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-B_Mask.gbr'.
+Plotted to 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Local Disk D_21720242141\KiCad_Projekt\the_beast\the_beast-job.gbrjob'.
+Info: Done.

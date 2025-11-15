@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "NRF52840-DK")(type "KiCad")(uri "C:/Users/mh293/OneDrive/Dokument/Downloads/NRF52840_DK/NRF52840-DK.kicad_sym")(options "")(descr ""))
+  (lib (name "MCU_Nordic")(type "KiCad")(uri "${KIPRJMOD}/MCU_Nordic.kicad_sym")(options "")(descr ""))
+)

@@ -1,0 +1,37 @@
+** Drc report for the_beast.kicad_pcb **
+** Created on 2024-04-16T15:02:51+0200 **
+
+** Found 1 DRC violations **
+[lib_footprint_mismatch]: Footprint 'DSUB-15_Male_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm' does not match copy in library 'Connector_Dsub'.
+    Local override; warning
+    @(168.5697 mm, 76.2000 mm): Footprint J1
+
+** Found 6 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(66.8932 mm, 43.2820 mm): PTH pad 7 [/5 V] of J8
+    @(84.5312 mm, 78.9432 mm): PTH pad 5 [/5 V] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.2732 mm, 43.2820 mm): PTH pad 4 [/NC] of J8
+    @(56.7332 mm, 43.2820 mm): PTH pad 3 [/NC] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.8132 mm, 43.2820 mm): PTH pad 5 [/NC] of J8
+    @(59.2732 mm, 43.2820 mm): PTH pad 4 [/NC] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.3532 mm, 43.2820 mm): PTH pad 6 [/NC] of J8
+    @(61.8132 mm, 43.2820 mm): PTH pad 5 [/NC] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.7332 mm, 43.2820 mm): PTH pad 3 [/NC] of J8
+    @(51.6532 mm, 43.2820 mm): PTH pad 1 [/NC] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(51.6532 mm, 43.2820 mm): PTH pad 1 [/NC] of J8
+    @(51.6632 mm, 66.1192 mm): PTH pad 1 [/NC] of J7
+
+** Found 0 Footprint errors **
+
+** End of Report **
